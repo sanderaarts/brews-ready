@@ -21,7 +21,7 @@ NOW=$(date +%s)
 echo $NOW > $LAST_RUN
 
 if [ $(( (NOW - THEN) / 3600 )) -ge $MIN_INTERVAL_HOURS ]; then
-  echo 'Running `brew upgrade --greedy --dry-run` to see if there any outdated packages.'
+  echo 'Running `brew upgrade --greedy --dry-run` to see if there are any outdated packages.'
   echo 'If so, run:'
   echo '\nbrew upgrade --greedy\n'
   echo 'If a cask gives an error (unavailable/does not exist), then reinstall it: `brew reinstall FORMULA` or `brew reinstall --cask CASK`'
