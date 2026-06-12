@@ -1,0 +1,10 @@
+#!/bin/sh
+
+# brew upgrade's greedyness. One of '--greedy'|'--greedy-latest'|'--greedy-auto-updates'|''. Default: ''
+BREW_READY_GREEDY=
+
+# Minimal interval between checks. Default: 24
+BREW_READY_MIN_INTERVAL_HOURS=
+
+# Whether to skip confirmation before downloading and upgrading. Default: false
+BREW_READY_SKIP_CONFIRMATION=
