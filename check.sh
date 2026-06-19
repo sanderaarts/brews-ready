@@ -27,11 +27,11 @@ fi
 
 # command
 COMMAND=(brew upgrade)
-if [ -n GREEDYNESS ]; then
-  COMMAND+=($GREEDYNESS)
-fi
 if [ "${BREW_READY_SKIP_CONFIRMATION:-false}" == true ]; then
   COMMAND+=(--no-ask)
+fi
+if [ -n GREEDYNESS ]; then
+  COMMAND+=($GREEDYNESS)
 fi
 DRY_RUN_COMMAND=("${COMMAND[@]}")
 DRY_RUN_COMMAND+=(--dry-run)
