@@ -9,5 +9,5 @@ _*)_ In Apple's _Terminal_ app go to **Settings** > **Profiles** > **Shell** and
 `~/brews-ready/check.sh`) at **Startup** > **Run command**.
 
 ## Options
-Hourly interval, greedyness and whether or not to ask for confirmation can be adjusted by creating a copy of
+Hourly interval, greediness and whether or not to ask for confirmation can be adjusted by creating a copy of
 `options.sh.dist` called `options.sh` and setting the options you want there.
